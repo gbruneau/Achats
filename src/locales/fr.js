@@ -175,6 +175,9 @@ export default {
   'about.builtWith': 'Construite avec',
   'about.and': 'et',
   'about.icons': 'Icônes inspirées de',
+  'about.support': 'Soutenir',
+  'about.supportText': 'Épicerie est gratuite et sans publicité. Si elle vous est utile, vous pouvez m’offrir un café.',
+  'about.supportBtn': 'Soutenir sur Ko-fi',
   'about.privacy': 'Confidentialité',
   'about.privacyText':
     'Vos listes, produits et catégories restent dans votre navigateur, sur cet appareil. Il n’y a ni compte ni serveur. Un lien de partage contient la liste elle-même : seules les personnes à qui vous l’envoyez peuvent la voir.',

@@ -8,6 +8,8 @@ const LINKS = [
   { icon: 'github', label: 'GitHub', href: 'https://github.com/gbruneau' },
   { icon: 'linkedin', label: 'LinkedIn', href: 'https://www.linkedin.com/in/guybruneau1964/' },
 ]
+// Ko-fi page for tips (same page for all of Guy's apps).
+const KOFI = 'https://ko-fi.com/guybruneau'
 </script>
 
 <template>
@@ -40,6 +42,14 @@ const LINKS = [
         <a href="https://vite.dev" target="_blank" rel="noopener">Vite</a>. {{ t('about.icons') }}
         <a href="https://fonts.google.com/icons" target="_blank" rel="noopener">Material Symbols</a> (Apache 2.0).
       </p>
+    </section>
+
+    <section class="card">
+      <h2 class="with-icon"><AppIcon name="coffee" :size="20" /> {{ t('about.support') }}</h2>
+      <p>{{ t('about.supportText') }}</p>
+      <a :href="KOFI" target="_blank" rel="noopener" class="support with-icon">
+        <AppIcon name="coffee" :size="20" /> {{ t('about.supportBtn') }}
+      </a>
     </section>
 
     <section class="card">
@@ -88,6 +98,18 @@ p {
 }
 a {
   color: var(--accent);
+}
+.support {
+  display: inline-flex;
+  padding: 0.6rem 1.1rem;
+  border-radius: 999px;
+  background: var(--accent);
+  color: var(--on-accent);
+  font-weight: 600;
+  text-decoration: none;
+}
+.support:hover {
+  filter: brightness(1.08);
 }
 .links {
   list-style: none;

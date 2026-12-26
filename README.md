@@ -1,5 +1,8 @@
 # Épicerie
 
+A grocery list sorted by store aisle, live at <https://epicerie.guybruneau.app>.
+Free and ad-free: you can support it on [Ko-fi](https://ko-fi.com/guybruneau).
+
 This template should help get you started developing with Vue 3 in Vite.
 
 ## Recommended IDE Setup

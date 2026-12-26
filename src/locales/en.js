@@ -175,6 +175,9 @@ export default {
   'about.builtWith': 'Built with',
   'about.and': 'and',
   'about.icons': 'Icons based on',
+  'about.support': 'Support',
+  'about.supportText': 'Épicerie is free and ad-free. If you find it useful, you can buy me a coffee.',
+  'about.supportBtn': 'Support on Ko-fi',
   'about.privacy': 'Privacy',
   'about.privacyText':
     'Your lists, products and categories stay in your browser, on this device. There is no account and no server. A share link contains the list itself: only the people you send it to can see it.',
