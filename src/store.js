@@ -1,4 +1,4 @@
-// The app's data: categories, products and the grocery list.
+// The app's data: categories, products and the shopping list.
 // Everything is kept in the browser (localStorage), so it survives reloads.
 import { computed, reactive, watch } from 'vue'
 import { allTexts, lang, t } from '@/i18n'
@@ -213,7 +213,7 @@ export function deleteProduct(id) {
   state.items = state.items.filter((i) => i.productId !== id)
 }
 
-// ---- Grocery list ---------------------------------------------------------
+// ---- Shopping list ---------------------------------------------------------
 
 /** Puts a product on the list (or back on it, if it was checked off). */
 export function addItem(productId) {

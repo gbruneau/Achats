@@ -1,12 +1,13 @@
-// Cloudflare Workers (static assets) setup for Épicerie.
+// Cloudflare Workers (static assets) setup for Achats.
 // Vite builds the app into dist/; Cloudflare serves it at
-// https://epicerie.guybruneau.app only (no workers.dev address).
+// https://achats.guybruneau.app only (no workers.dev address).
 // Publish:
 //   npm run build
 //   npx wrangler deploy
 // Cache rules are in public/_headers.
+// The old address epicerie.guybruneau.app is served by redirect/ (see there).
 {
-  "name": "epicerie",
+  "name": "achats",
   "compatibility_date": "2026-12-01",
   "assets": {
     "directory": "./dist",
@@ -14,6 +15,6 @@
   },
   "workers_dev": false,
   "routes": [
-    { "pattern": "epicerie.guybruneau.app", "custom_domain": true }
+    { "pattern": "achats.guybruneau.app", "custom_domain": true }
   ]
 }

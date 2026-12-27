@@ -7,6 +7,31 @@
     <link rel="manifest" href="/manifest.webmanifest">
     <meta name="theme-color" content="#0b7f86">
     <script>
+      // The app moved from epicerie.guybruneau.app. The old address sends its
+      // saved data here in the address (#/demenager?d=…&h=…), never to a server.
+      // It is kept only if this address has no list yet, before the app starts.
+      (function () {
+        var m = location.hash.match(/^#\/demenager\?d=([A-Za-z0-9_-]*)(?:&h=([A-Za-z0-9_-]*))?$/)
+        if (!m) return
+        function decode(text) {
+          var bin = atob(text.replace(/-/g, '+').replace(/_/g, '/'))
+          return new TextDecoder().decode(Uint8Array.from(bin, function (c) { return c.charCodeAt(0) }))
+        }
+        var hash = '#/'
+        try {
+          if (m[2]) hash = decode(m[2])
+          if (m[1] && !localStorage.getItem('epicerie:v1')) {
+            var data = JSON.parse(decode(m[1]))
+            Object.keys(data).forEach(function (k) {
+              if (k.indexOf('epicerie:') === 0 && typeof data[k] === 'string') localStorage.setItem(k, data[k])
+            })
+          }
+        } catch (e) {}
+        if (hash.charAt(0) !== '#') hash = '#/'
+        history.replaceState(null, '', location.pathname + hash)
+      })()
+    </script>
+    <script>
       // Apply the saved light/dark choice before the page is drawn (no flash).
       (function () {
         var theme = null
@@ -16,9 +41,9 @@
         document.querySelector('meta[name=theme-color]').content = dark ? '#121819' : '#0b7f86'
       })()
     </script>
-    <meta name="description" content="Liste d’épicerie classée par catégorie.">
+    <meta name="description" content="Liste d’achats classée par catégorie.">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Épicerie</title>
+    <title>Achats</title>
   </head>
   <body>
     <div id="app"></div>

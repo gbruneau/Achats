@@ -17,7 +17,7 @@ const KOFI = 'https://ko-fi.com/guybruneau'
     <section class="card intro">
       <img src="/favicon.svg" alt="" width="64" height="64" />
       <div>
-        <h2>Épicerie</h2>
+        <h2>{{ t('app.name') }}</h2>
         <p class="version">{{ t('about.version', { v: version }) }}</p>
         <p>{{ t('about.tagline') }}</p>
       </div>

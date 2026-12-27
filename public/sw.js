@@ -1,7 +1,7 @@
-// Service worker: lets Épicerie open without a connection (in the store,
+// Service worker: lets Achats open without a connection (in the store,
 // in a basement aisle…). Pages are fetched from the network first and fall
 // back to the saved copy; built files (hashed names) come from the cache.
-const CACHE = 'epicerie-v1'
+const CACHE = 'achats-v1'
 const SHELL = ['/', '/favicon.svg', '/manifest.webmanifest', '/icon-192.png', '/icon-512.png']
 
 self.addEventListener('install', (event) => {

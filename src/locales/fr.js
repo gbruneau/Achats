@@ -3,7 +3,7 @@ const s = (n, one, other) => (n < 2 ? one : other)
 
 export default {
   // Toolbar, footer, tabs
-  'app.name': 'Épicerie',
+  'app.name': 'Achats',
   'nav.toolbar': 'Barre d’outils',
   'nav.newList': 'Nouvelle liste',
   'nav.myList': 'Ma liste',
@@ -142,10 +142,10 @@ export default {
   'backup.imported': ({ c, p }) => `Réglages importés : ${c} catégories et ${s(p, `${p} produit`, `${p} produits`)}.`,
   'backup.dropped': ({ n }) =>
     s(n, `${n} article de la liste a été retiré, car son produit n’existe plus.`, `${n} articles de la liste ont été retirés, car leur produit n’existe plus.`),
-  'backup.wrongFile': 'Ce fichier n’est pas une sauvegarde de réglages Épicerie.',
+  'backup.wrongFile': 'Ce fichier n’est pas une sauvegarde de réglages Achats.',
 
   // Sharing
-  'share.title': 'Liste d’épicerie',
+  'share.title': 'Liste d’achats',
   'share.messageLabel': 'Message (facultatif)',
   'share.placeholder': 'Ex. : Peux-tu passer à l’épicerie en revenant ?',
   'share.copy': 'Copier le lien',
@@ -167,7 +167,7 @@ export default {
 
   // About
   'about.version': 'Version {v}',
-  'about.tagline': 'Une liste d’épicerie classée par catégorie, dans l’ordre des allées de votre magasin.',
+  'about.tagline': 'Une liste d’achats classée par catégorie, dans l’ordre des allées de votre magasin.',
   'about.credits': 'Crédits',
   'about.madeBy': 'Conçue par',
   'about.claudeBefore': 'Programmée avec l’aide de',
@@ -176,7 +176,7 @@ export default {
   'about.and': 'et',
   'about.icons': 'Icônes inspirées de',
   'about.support': 'Soutenir',
-  'about.supportText': 'Épicerie est gratuite et sans publicité. Si elle vous est utile, vous pouvez m’offrir un café.',
+  'about.supportText': 'Achats est gratuite et sans publicité. Si elle vous est utile, vous pouvez m’offrir un café.',
   'about.supportBtn': 'Soutenir sur Ko-fi',
   'about.privacy': 'Confidentialité',
   'about.privacyText':
@@ -218,7 +218,7 @@ export default {
         { icons: ['check', 'close', 'delete'], name: 'Enregistrer, annuler, supprimer', text: 'Au bas des fenêtres, ✓ enregistre (ou ajoute), × ferme sans rien changer et la corbeille supprime.' },
         { icons: ['add', 'pencil'], name: 'Catégories', text: 'Le + d’une catégorie ouvre une fenêtre pour y ajouter un produit. Le crayon (ou un toucher sur son nom) permet de la renommer ou de la supprimer ; ses produits passent alors dans « Sans catégorie ». Nouvelle catégorie en crée une.' },
         { icons: ['sortAlpha'], name: 'Ordre alphabétique', text: 'Les catégories sont classées de A à Z.' },
-        { icons: ['grip'], name: 'Ordre personnalisé', text: 'Faites glisser une catégorie par sa poignée pour suivre l’ordre des allées de votre épicerie. Cet ordre est conservé si vous passez en ordre alphabétique.' },
+        { icons: ['grip'], name: 'Ordre personnalisé', text: 'Faites glisser une catégorie par sa poignée pour suivre l’ordre des allées de votre magasin. Cet ordre est conservé si vous passez en ordre alphabétique.' },
         { icons: ['checkbox'], name: 'Catégories terminées à la fin', text: 'Dans Préférences, cette option fait descendre au bas de la liste une catégorie dont tous les articles sont cochés. Désactivée par défaut.' },
         { badge: 'FR', name: 'Langue', text: 'Dans Préférences : français, anglais ou espagnol. En mode automatique, la langue de l’appareil (l’anglais pour toute autre langue).' },
         { icons: ['download', 'upload'], name: 'Sauvegarde', text: 'Exportez vos catégories et produits dans un fichier JSON, et importez-les sur un autre appareil.' },

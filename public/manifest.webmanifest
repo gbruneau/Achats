@@ -1,7 +1,7 @@
 {
-  "name": "Épicerie",
-  "short_name": "Épicerie",
-  "description": "Liste d’épicerie classée par catégorie.",
+  "name": "Achats",
+  "short_name": "Achats",
+  "description": "Liste d’achats classée par catégorie.",
   "lang": "fr",
   "id": "/",
   "start_url": "/",

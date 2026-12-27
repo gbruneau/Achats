@@ -3,7 +3,7 @@ const s = (n, one, other) => (n === 1 ? one : other)
 
 export default {
   // Toolbar, footer, tabs
-  'app.name': 'Épicerie',
+  'app.name': 'Achats',
   'nav.toolbar': 'Barra de herramientas',
   'nav.newList': 'Nueva lista',
   'nav.myList': 'Mi lista',
@@ -142,7 +142,7 @@ export default {
   'backup.imported': ({ c, p }) => `Ajustes importados: ${c} categorías y ${s(p, `${p} producto`, `${p} productos`)}.`,
   'backup.dropped': ({ n }) =>
     s(n, `Se quitó ${n} artículo de la lista, porque su producto ya no existe.`, `Se quitaron ${n} artículos de la lista, porque su producto ya no existe.`),
-  'backup.wrongFile': 'Este archivo no es una copia de ajustes de Épicerie.',
+  'backup.wrongFile': 'Este archivo no es una copia de ajustes de Achats.',
 
   // Sharing
   'share.title': 'Lista de compras',
@@ -176,7 +176,7 @@ export default {
   'about.and': 'y',
   'about.icons': 'Iconos inspirados en',
   'about.support': 'Apoyar',
-  'about.supportText': 'Épicerie es gratuita y sin publicidad. Si le resulta útil, puede invitarme a un café.',
+  'about.supportText': 'Achats es gratuita y sin publicidad. Si le resulta útil, puede invitarme a un café.',
   'about.supportBtn': 'Apoyar en Ko-fi',
   'about.privacy': 'Privacidad',
   'about.privacyText':

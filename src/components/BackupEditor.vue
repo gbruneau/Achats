@@ -18,7 +18,7 @@ function download() {
   const url = URL.createObjectURL(blob)
   const a = document.createElement('a')
   a.href = url
-  a.download = `epicerie-reglages-${new Date().toISOString().slice(0, 10)}.json`
+  a.download = `achats-reglages-${new Date().toISOString().slice(0, 10)}.json`
   document.body.append(a)
   a.click()
   a.remove()

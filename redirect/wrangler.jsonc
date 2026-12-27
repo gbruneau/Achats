@@ -1,0 +1,18 @@
+// The app's old address, epicerie.guybruneau.app. This worker keeps the old
+// name ("epicerie") and serves only a page that carries the user's saved data
+// (localStorage, which belongs to each address) to https://achats.guybruneau.app
+// and goes there, keeping any share link (#/partage?l=…).
+// Publish from this folder:
+//   cd redirect && npx wrangler deploy
+{
+  "name": "epicerie",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./public",
+    "not_found_handling": "single-page-application"
+  },
+  "workers_dev": false,
+  "routes": [
+    { "pattern": "epicerie.guybruneau.app", "custom_domain": true }
+  ]
+}

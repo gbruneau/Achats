@@ -1,11 +1,15 @@
-# Épicerie
+# Achats
 
-A grocery list app (French, English, Spanish), sorted by category in the order of the store's
+A shopping list app, formerly Épicerie (French, English, Spanish), sorted by category in the order of the store's
 aisles. Vue 3 + Vite, plain JavaScript (no TypeScript), no back end: all data
 lives in the browser's localStorage. Installable (PWA) and works offline.
 
-- Live: https://epicerie.guybruneau.app (Cloudflare Workers static assets)
-- Repo: https://github.com/gbruneau/Epicerie (public), branch `main`
+- Live: https://achats.guybruneau.app (Cloudflare Workers static assets). The old
+  address epicerie.guybruneau.app is served by `redirect/` (its own worker, still
+  named `epicerie`): a page that sends the saved data to the new address in
+  `#/demenager?d=…&h=…` (read by the inline script in `index.html`) and goes there.
+  localStorage keys keep their `epicerie:` prefix on purpose.
+- Repo: https://github.com/gbruneau/Achats (public), branch `main`
 - The owner works remotely from an Android phone: send screenshots of visible
   changes, and test at phone width (360–390 px) first.
 
@@ -16,7 +20,7 @@ npm run dev        # dev server (the preview config uses port 5175)
 npm run lint       # oxlint + eslint, both with --fix
 npm run build      # production build into dist/
 npm run preview    # serve dist/ (service worker only runs in a production build)
-npx wrangler deploy   # publish dist/ to epicerie.guybruneau.app (run build first)
+npx wrangler deploy   # publish dist/ to achats.guybruneau.app (run build first)
 ```
 
 Always run `npm run lint` and `npm run build` before calling work done. There
@@ -75,7 +79,7 @@ is no unit test suite; changes are verified in a browser (headless Chrome).
 
 ## Service worker
 
-`public/sw.js` (cache `epicerie-v1`): page loads are network-first, other
+`public/sw.js` (cache `achats-v1`): page loads are network-first, other
 same-origin files cache-first (Vite hashes their names). It is registered only
 in production builds. If you change the caching strategy or the precached file
 list, bump the cache name so old caches are deleted.

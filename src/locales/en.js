@@ -3,7 +3,7 @@ const s = (n, one, other) => (n === 1 ? one : other)
 
 export default {
   // Toolbar, footer, tabs
-  'app.name': 'Épicerie',
+  'app.name': 'Achats',
   'nav.toolbar': 'Toolbar',
   'nav.newList': 'New list',
   'nav.myList': 'My list',
@@ -142,10 +142,10 @@ export default {
   'backup.imported': ({ c, p }) => `Settings imported: ${c} categories and ${s(p, `${p} product`, `${p} products`)}.`,
   'backup.dropped': ({ n }) =>
     s(n, `${n} item was removed from the list, because its product no longer exists.`, `${n} items were removed from the list, because their product no longer exists.`),
-  'backup.wrongFile': 'This file is not an Épicerie settings backup.',
+  'backup.wrongFile': 'This file is not an Achats settings backup.',
 
   // Sharing
-  'share.title': 'Grocery list',
+  'share.title': 'Shopping list',
   'share.messageLabel': 'Message (optional)',
   'share.placeholder': 'E.g. Could you stop by the grocery store on your way home?',
   'share.copy': 'Copy the link',
@@ -167,7 +167,7 @@ export default {
 
   // About
   'about.version': 'Version {v}',
-  'about.tagline': 'A grocery list sorted by category, in the order of your store’s aisles.',
+  'about.tagline': 'A shopping list sorted by category, in the order of your store’s aisles.',
   'about.credits': 'Credits',
   'about.madeBy': 'Designed by',
   'about.claudeBefore': 'Programmed with the help of',
@@ -176,7 +176,7 @@ export default {
   'about.and': 'and',
   'about.icons': 'Icons based on',
   'about.support': 'Support',
-  'about.supportText': 'Épicerie is free and ad-free. If you find it useful, you can buy me a coffee.',
+  'about.supportText': 'Achats is free and ad-free. If you find it useful, you can buy me a coffee.',
   'about.supportBtn': 'Support on Ko-fi',
   'about.privacy': 'Privacy',
   'about.privacyText':
@@ -218,7 +218,7 @@ export default {
         { icons: ['check', 'close', 'delete'], name: 'Save, cancel, delete', text: 'At the bottom of the windows, ✓ saves (or adds), × closes without changing anything and the bin deletes.' },
         { icons: ['add', 'pencil'], name: 'Categories', text: 'A category’s + opens a window to add a product to it. The pencil (or tapping its name) lets you rename or delete it; its products then move to “Uncategorized”. New category creates one.' },
         { icons: ['sortAlpha'], name: 'Alphabetical order', text: 'Categories are sorted from A to Z.' },
-        { icons: ['grip'], name: 'Custom order', text: 'Drag a category by its handle to follow the order of your grocery store’s aisles. This order is kept if you switch to alphabetical.' },
+        { icons: ['grip'], name: 'Custom order', text: 'Drag a category by its handle to follow the order of your store’s aisles. This order is kept if you switch to alphabetical.' },
         { icons: ['checkbox'], name: 'Finished categories last', text: 'In Preferences, this option moves a category whose items are all checked to the bottom of the list. Off by default.' },
         { badge: 'EN', name: 'Language', text: 'In Preferences: French, English or Spanish. In automatic mode, the device’s language (English for any other language).' },
         { icons: ['download', 'upload'], name: 'Backup', text: 'Export your categories and products to a JSON file, and import them on another device.' },
