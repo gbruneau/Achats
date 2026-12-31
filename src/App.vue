@@ -121,7 +121,7 @@ function startNewList() {
 }
 .logo {
   display: flex;
-  margin-right: 0.35rem;
+  margin-inline-end: 0.35rem;
   border-radius: 9px;
 }
 .logo img {
@@ -151,7 +151,7 @@ function startNewList() {
 .filter .badge {
   position: absolute;
   top: 0.1rem;
-  right: 0.05rem;
+  inset-inline-end: 0.05rem;
   min-width: 1.1rem;
   height: 1.1rem;
   padding: 0 0.25rem;
@@ -189,7 +189,7 @@ function startNewList() {
     height: 2.25rem;
   }
   .logo {
-    margin-right: 0.15rem;
+    margin-inline-end: 0.15rem;
   }
   .logo img {
     width: 2.1rem;

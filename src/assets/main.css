@@ -198,7 +198,7 @@ button.icon.danger:hover {
   justify-content: center;
 }
 .dialog__actions .danger-text {
-  margin-left: auto;
+  margin-inline-start: auto;
   color: var(--danger);
   border-color: color-mix(in srgb, var(--danger) 50%, transparent);
 }

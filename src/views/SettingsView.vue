@@ -97,7 +97,7 @@ watch(tab, async () => {
   display: inline-block;
   min-width: 1.3rem;
   padding: 0 0.35rem;
-  margin-left: 0.2rem;
+  margin-inline-start: 0.2rem;
   border-radius: 999px;
   background: var(--line);
   color: var(--muted);

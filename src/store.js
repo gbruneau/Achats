@@ -2,12 +2,11 @@
 // Everything is kept in the browser (localStorage), so it survives reloads.
 import { computed, reactive, watch } from 'vue'
 import { allTexts, lang, t } from '@/i18n'
-import { fold } from '@/search'
+import { collator, fold } from '@/search'
 
 const STORAGE_KEY = 'epicerie:v1'
 
-const collator = new Intl.Collator(['fr', 'en', 'es'], { sensitivity: 'base', numeric: true })
-export const byName = (a, b) => collator.compare(a.name, b.name)
+export const byName = (a, b) => collator().compare(a.name, b.name)
 // "Sirop d’érable" and "sirop d'erable" are the same name.
 export const sameName = (a, b) => fold(a) === fold(b)
 

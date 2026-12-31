@@ -1,6 +1,6 @@
 # Achats
 
-A shopping list app, formerly Épicerie (French, English, Spanish), sorted by category in the order of the store's
+A shopping list app, formerly Épicerie (French, English, Spanish, Portuguese, Chinese, Arabic, Hindi, Bengali: the same eight languages as LifeHex), sorted by category in the order of the store's
 aisles. Vue 3 + Vite, plain JavaScript (no TypeScript), no back end: all data
 lives in the browser's localStorage. Installable (PWA) and works offline.
 
@@ -38,10 +38,10 @@ is no unit test suite; changes are verified in a browser (headless Chrome).
 
 | Path | What it is |
 | --- | --- |
-| `src/i18n.js` | Languages fr/en/es (same code as Grandeur's). `t(key, params)` for text, `tm(key)` for structured content (Help). Choice in Settings › Préférences (key `epicerie:lang`); automatic = device language, English for any other. Missing text falls back to English. French typography (no-break spaces before `: ; ? !` and inside « ») is added automatically. |
-| `src/locales/` | `fr.js`, `en.js`, `es.js`: every user-facing text, same keys in each. Values may be functions of params (plurals). |
+| `src/i18n.js` | Languages fr/en/es/pt/zh/ar/hi/bn. Arabic sets `dir="rtl"` on `<html>`, so CSS uses logical properties (`margin-inline-start`, `text-align: start`…), never left/right. `t(key, params)` for text, `tm(key)` for structured content (Help). Choice in Settings › Préférences (key `epicerie:lang`); automatic = device language, English for any other. Missing text falls back to English. French typography (no-break spaces before `: ; ? !` and inside « ») is added automatically. |
+| `src/locales/` | One file per language: every user-facing text, same keys in each. The Help sections must have the same topics and icons in every file. Values may be functions of params (plurals). |
 | `src/store.js` | The data: categories, products, list items, sort mode. Default categories and products carry a `key` (`dcat.*`, `dprod.*`): their names follow the language until the user renames them (`relabel`); old data gets keys by matching names in any language (`assignKeys`). `localName` shows a received default name in the reader's language. `addOne` (the + in Settings › Produits) adds a product or raises its quantity by 1 ("2 L" → "3 L"). Reactive, saved to localStorage key `epicerie:v1`. All mutations go through its exported functions. |
-| `src/search.js` | Forgiving French matching: `fold()` drops case, accents, œ/æ, punctuation ("era" finds "Sirop d’érable"). Also used by `sameName` to detect duplicates. |
+| `src/search.js` | Forgiving matching in any script: `fold()` drops case, accents, œ/æ, Arabic short vowels, punctuation ("era" finds "Sirop d’érable"). `collator()` sorts in the interface language. Also used by `sameName` to detect duplicates. |
 | `src/share.js` | Share links: list + optional message → JSON → deflate-raw → base64url in `#/partage?l=…`. Received lists are kept per link (`epicerie:partage:*`, last 10). |
 | `src/filter.js` | Category filter of the list (toolbar funnel, `FilterDialog`), saved under `epicerie:filtre`; `'none'` is "Sans catégorie". A product added from the list joins the filter so it stays visible. Sharing applies the filter (only the categories shown are sent; the share dialog says so). |
 | `src/toolbar.js` | Header toolbar state: each page calls `registerShare()` to say what the Share button shares. |
@@ -54,7 +54,7 @@ is no unit test suite; changes are verified in a browser (headless Chrome).
 
 ## Conventions
 
-- **All user-facing text goes through `t()`** with its key in all three
+- **All user-facing text goes through `t()`** with its key in all eight
   `src/locales` files; never write text directly in a component. French is
   Québec usage (« courriel », « yogourt ») with « … » and ’. Code comments are
   in English.

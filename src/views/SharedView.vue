@@ -109,8 +109,11 @@ registerShare({ groups: () => groups.value, enabled: () => items.value.length > 
 .message {
   margin: 0 0 1.25rem;
   padding: 0.75rem 1rem;
-  border-left: 4px solid var(--accent);
-  border-radius: 0 10px 10px 0;
+  border-inline-start: 4px solid var(--accent);
+  border-start-start-radius: 0;
+  border-end-start-radius: 0;
+  border-start-end-radius: 10px;
+  border-end-end-radius: 10px;
   background: var(--surface);
   font-size: 1.05rem;
 }

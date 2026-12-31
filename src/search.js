@@ -1,16 +1,21 @@
-// Forgiving search for French product names: capitals, accents, ligatures,
-// apostrophes and hyphens don't matter, so "era" finds "Sirop d'érable" and
+import { lang } from '@/i18n'
+
+// Forgiving search for product names: capitals, accents, ligatures,
+// apostrophes and hyphens don't matter (in any script: Chinese, Arabic,
+// Devanagari and Bengali letters are kept), so "era" finds "Sirop d'érable" and
 // "oeuf" finds "Œufs".
 
 /** Lowercase, without accents or punctuation: "Sirop d’Érable" → "sirop d erable". */
 export function fold(text) {
   return String(text)
-    .toLocaleLowerCase('fr')
+    .toLowerCase()
     .replace(/œ/g, 'oe')
     .replace(/æ/g, 'ae')
     .normalize('NFD')
-    .replace(/[̀-ͯ]/g, '')
-    .replace(/[^a-z0-9]+/g, ' ')
+    .replace(/[\u0300-\u036f]/g, '')
+    // Arabic short vowels and tatweel are optional.
+    .replace(/[\u064b-\u065f\u0670\u0640]/g, '')
+    .replace(/[^\p{L}\p{M}\p{N}]+/gu, ' ')
     .trim()
 }
 
@@ -29,14 +34,16 @@ export function matchScore(name, query) {
   return 1
 }
 
-const collator = new Intl.Collator('fr', { sensitivity: 'base', numeric: true })
+const collators = {}
+/** Alphabetical order in the interface language. */
+export const collator = () => (collators[lang.value] ??= new Intl.Collator(lang.value, { sensitivity: 'base', numeric: true }))
 
 /** The products matching a search, best first, then alphabetical. */
 export function searchProducts(products, query, limit = Infinity) {
   return products
     .map((product) => ({ product, score: matchScore(product.name, query) }))
     .filter((m) => m.score)
-    .sort((a, b) => b.score - a.score || collator.compare(a.product.name, b.product.name))
+    .sort((a, b) => b.score - a.score || collator().compare(a.product.name, b.product.name))
     .slice(0, limit)
     .map((m) => m.product)
 }

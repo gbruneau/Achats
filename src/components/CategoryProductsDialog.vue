@@ -95,7 +95,7 @@ li {
   display: inline-flex;
   align-items: center;
   gap: 0.15rem;
-  margin-left: 0.35rem;
+  margin-inline-start: 0.35rem;
   padding: 0.05rem 0.45rem;
   border-radius: 999px;
   background: var(--accent);

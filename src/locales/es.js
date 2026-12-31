@@ -220,7 +220,7 @@ export default {
         { icons: ['sortAlpha'], name: 'Orden alfabético', text: 'Las categorías se ordenan de la A a la Z.' },
         { icons: ['grip'], name: 'Orden personalizado', text: 'Arrastre una categoría por su asa para seguir el orden de los pasillos de su tienda. Este orden se conserva si pasa al orden alfabético.' },
         { icons: ['checkbox'], name: 'Categorías terminadas al final', text: 'En Preferencias, esta opción baja al final de la lista una categoría con todos sus artículos marcados. Desactivada por defecto.' },
-        { badge: 'ES', name: 'Idioma', text: 'En Preferencias: francés, inglés o español. En modo automático, el idioma del dispositivo (inglés para los demás idiomas).' },
+        { badge: 'ES', name: 'Idioma', text: 'En Preferencias: español, francés, inglés, portugués, chino, árabe, hindi o bengalí. En modo automático, el idioma del dispositivo (inglés para los demás idiomas).' },
         { icons: ['download', 'upload'], name: 'Copia de seguridad', text: 'Exporte sus categorías y productos a un archivo JSON e impórtelos en otro dispositivo.' },
       ],
     },

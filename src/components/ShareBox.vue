@@ -145,7 +145,7 @@ textarea:focus {
 }
 .share-box__count {
   margin: 0.15rem 0 0.5rem;
-  text-align: right;
+  text-align: end;
   font-size: 0.75rem;
   color: var(--muted);
 }

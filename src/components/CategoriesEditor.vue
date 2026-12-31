@@ -220,7 +220,7 @@ li {
   background: none;
   color: var(--text);
   font: inherit;
-  text-align: left;
+  text-align: start;
   cursor: pointer;
   border-radius: 8px;
 }

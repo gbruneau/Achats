@@ -220,7 +220,7 @@ export default {
         { icons: ['sortAlpha'], name: 'Alphabetical order', text: 'Categories are sorted from A to Z.' },
         { icons: ['grip'], name: 'Custom order', text: 'Drag a category by its handle to follow the order of your store’s aisles. This order is kept if you switch to alphabetical.' },
         { icons: ['checkbox'], name: 'Finished categories last', text: 'In Preferences, this option moves a category whose items are all checked to the bottom of the list. Off by default.' },
-        { badge: 'EN', name: 'Language', text: 'In Preferences: French, English or Spanish. In automatic mode, the device’s language (English for any other language).' },
+        { badge: 'EN', name: 'Language', text: 'In Preferences: English, French, Spanish, Portuguese, Chinese, Arabic, Hindi or Bengali. In automatic mode, the device’s language (English for any other language).' },
         { icons: ['download', 'upload'], name: 'Backup', text: 'Export your categories and products to a JSON file, and import them on another device.' },
       ],
     },

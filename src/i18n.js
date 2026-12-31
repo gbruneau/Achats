@@ -1,15 +1,30 @@
-// Interface language: French, English or Spanish. Chosen in Settings, or
-// "automatic": the device's language when it is one of the three, otherwise
-// English. A text missing in a language falls back to English.
+// Interface language, one of the eight below (the same as LifeHex). Chosen in
+// Settings, or "automatic": the device's language when we have it, otherwise
+// English. Arabic is written right to left. A text missing in a language falls back to English.
 import { computed, ref, watch } from 'vue'
 import en from '@/locales/en'
 import es from '@/locales/es'
 import fr from '@/locales/fr'
+import pt from '@/locales/pt'
+import zh from '@/locales/zh'
+import ar from '@/locales/ar'
+import hi from '@/locales/hi'
+import bn from '@/locales/bn'
 
-export const LANGUAGES = { fr: 'Français', en: 'English', es: 'Español' }
-const MESSAGES = { fr, en, es }
+export const LANGUAGES = {
+  fr: 'Français',
+  en: 'English',
+  es: 'Español',
+  pt: 'Português',
+  zh: '中文（普通话）',
+  ar: 'العربية',
+  hi: 'हिन्दी',
+  bn: 'বাংলা',
+}
+const MESSAGES = { fr, en, es, pt, zh, ar, hi, bn }
+const RTL = new Set(['ar'])
 const KEY = 'epicerie:lang'
-const NUMBER_LOCALES = { fr: 'fr-CA', en: 'en-CA', es: 'es' }
+const NUMBER_LOCALES = { fr: 'fr-CA', en: 'en-CA', es: 'es', pt: 'pt-BR', zh: 'zh-CN', ar: 'ar-u-nu-latn', hi: 'hi-IN', bn: 'bn-u-nu-latn' }
 
 function detect() {
   for (const tag of navigator.languages?.length ? navigator.languages : [navigator.language]) {
@@ -19,7 +34,7 @@ function detect() {
   return 'en'
 }
 
-/** The choice in Settings: 'fr', 'en', 'es' or '' (automatic). */
+/** The choice in Settings: a code of LANGUAGES, or '' (automatic). */
 export const langChoice = ref(localStorage.getItem(KEY) in LANGUAGES ? localStorage.getItem(KEY) : '')
 export const detectedLang = detect()
 export const lang = computed(() => langChoice.value || detectedLang)
@@ -32,7 +47,14 @@ export function setLang(code) {
   else localStorage.removeItem(KEY)
 }
 
-watch(lang, (code) => (document.documentElement.lang = code), { immediate: true })
+watch(
+  lang,
+  (code) => {
+    document.documentElement.lang = code
+    document.documentElement.dir = RTL.has(code) ? 'rtl' : 'ltr'
+  },
+  { immediate: true },
+)
 
 // French typography: a no-break space before : ; ? ! » and after «.
 const frTypo = (text) => text.replace(/ ([:;?!»])/g, ' $1').replace(/« /g, '« ')
