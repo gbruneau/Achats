@@ -90,6 +90,12 @@ export default {
   'np.willAdd': 'It will be added to your products and to your list.',
   'np.willAddProduct': 'It will be added to your products.',
   'np.addToList': 'Add to the list',
+  'np.newCategory': 'New category',
+  'np.newCategoryPlaceholder': 'Name of the new category',
+  'np.chooseCategory': 'Choose an existing category',
+  'np.categoryExists': '“{name}” already exists: the product will go in it.',
+  'np.categoryWillAdd': 'The category “{name}” will be created.',
+  'np.categoryEmpty': 'The category name can’t be empty.',
 
   // Settings: products
   'prod.newBtn': 'New product',
@@ -189,7 +195,7 @@ export default {
       icon: 'checklist',
       topics: [
         { icons: ['app'], name: 'My list', text: 'The app icon, at the top left, brings you back to your list, wherever you are.' },
-        { icons: ['add'], name: 'Add', text: 'Type a product name and tap Add. From the first letters, your products are suggested, ignoring accents and capitals (“map” finds “Maple syrup”). An unknown name opens a window to correct the name and choose its category, then adds it to your products.' },
+        { icons: ['add'], name: 'Add', text: 'Type a product name and tap Add. From the first letters, your products are suggested, ignoring accents and capitals (“map” finds “Maple syrup”). An unknown name opens a window to correct the name and choose its category, then adds it to your products. The + next to the category creates a new one.' },
         { icons: ['add'], name: 'A category’s products', text: 'The + to the right of a category name opens the list of its products. Tap + to put one on the list; if it is already there, its quantity goes up by 1.' },
         { icons: ['checkbox'], name: 'Check', text: 'Check an item when it is in the cart. It is crossed out and moves to the bottom of its category.' },
         { badge: 'Qty', name: 'Quantity', text: 'The quantity starts at 1. Write whatever you like: “6”, “2 L”, “500 g”…' },

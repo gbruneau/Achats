@@ -57,7 +57,7 @@ function selectAll(event) {
 </script>
 
 <template>
-  <dialog ref="dialog" class="dialog share-box" aria-labelledby="share-title" @close="close" @click="backdrop">
+  <dialog ref="dialog" class="dialog dialog--top share-box" aria-labelledby="share-title" @close="close" @click="backdrop">
     <div class="dialog__head">
       <h2 id="share-title" class="with-icon">
         <AppIcon name="share" :size="20" />
@@ -106,12 +106,6 @@ function selectAll(event) {
 </template>
 
 <style scoped>
-/* Open just below the toolbar, near the share button, rather than centred. */
-.share-box {
-  margin: 4.25rem auto auto;
-  max-height: calc(100dvh - 5.25rem);
-  overflow-y: auto;
-}
 h2 :deep(svg) {
   color: var(--accent);
 }

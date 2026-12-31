@@ -89,6 +89,12 @@ export default {
   'np.willAdd': '它将被添加到你的商品和清单中。',
   'np.willAddProduct': '它将被添加到你的商品中。',
   'np.addToList': '添加到清单',
+  'np.newCategory': '新类别',
+  'np.newCategoryPlaceholder': '新类别的名称',
+  'np.chooseCategory': '选择已有类别',
+  'np.categoryExists': '“{name}”已存在：商品将放入该类别。',
+  'np.categoryWillAdd': '将创建类别“{name}”。',
+  'np.categoryEmpty': '类别名称不能为空。',
 
   // Settings: products
   'prod.newBtn': '新商品',
@@ -183,7 +189,7 @@ export default {
       icon: 'checklist',
       topics: [
         { icons: ['app'], name: '我的清单', text: '左上角的应用图标，无论你在哪里，都能带你回到清单。' },
-        { icons: ['add'], name: '添加', text: '输入商品名称并点按“添加”。输入头几个字就会提示你的商品（英文等字母不区分大小写和重音）。陌生的名称会打开一个窗口，让你修改名称并选择类别，然后加入你的商品。' },
+        { icons: ['add'], name: '添加', text: '输入商品名称并点按“添加”。输入头几个字就会提示你的商品（英文等字母不区分大小写和重音）。陌生的名称会打开一个窗口，让你修改名称并选择类别，然后加入你的商品。类别旁边的 + 可以新建类别。' },
         { icons: ['add'], name: '某个类别的商品', text: '类别名称右边的 + 会打开该类别的商品列表。点按 + 把商品放进清单；如果已在清单上，数量加 1。' },
         { icons: ['checkbox'], name: '勾选', text: '商品放进购物车后就勾选它。它会被划掉，并移到所在类别的底部。' },
         { badge: '数量', name: '数量', text: '数量从 1 开始。可以随意填写：“6”、“2 L”、“500 g”…' },

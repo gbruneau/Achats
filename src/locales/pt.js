@@ -90,6 +90,12 @@ export default {
   'np.willAdd': 'Será adicionado aos seus produtos e à sua lista.',
   'np.willAddProduct': 'Será adicionado aos seus produtos.',
   'np.addToList': 'Adicionar à lista',
+  'np.newCategory': 'Nova categoria',
+  'np.newCategoryPlaceholder': 'Nome da nova categoria',
+  'np.chooseCategory': 'Escolher uma categoria existente',
+  'np.categoryExists': '“{name}” já existe: o produto ficará nela.',
+  'np.categoryWillAdd': 'A categoria “{name}” será criada.',
+  'np.categoryEmpty': 'O nome da categoria não pode ficar vazio.',
 
   // Settings: products
   'prod.newBtn': 'Novo produto',
@@ -189,7 +195,7 @@ export default {
       icon: 'checklist',
       topics: [
         { icons: ['app'], name: 'Minha lista', text: 'O ícone do app, no alto à esquerda, leva de volta à sua lista, de onde você estiver.' },
-        { icons: ['add'], name: 'Adicionar', text: 'Digite o nome de um produto e toque em Adicionar. Desde as primeiras letras, seus produtos são sugeridos, sem importar acentos e maiúsculas (“maca” encontra “Maçãs”). Um nome desconhecido abre uma janela para corrigir o nome e escolher a categoria; depois ele é adicionado aos seus produtos.' },
+        { icons: ['add'], name: 'Adicionar', text: 'Digite o nome de um produto e toque em Adicionar. Desde as primeiras letras, seus produtos são sugeridos, sem importar acentos e maiúsculas (“maca” encontra “Maçãs”). Um nome desconhecido abre uma janela para corrigir o nome e escolher a categoria; depois ele é adicionado aos seus produtos. O + ao lado da categoria cria uma nova.' },
         { icons: ['add'], name: 'Produtos de uma categoria', text: 'O + à direita do nome de uma categoria abre a lista dos seus produtos. Toque em + para pôr um na lista; se ele já estiver lá, a quantidade sobe 1.' },
         { icons: ['checkbox'], name: 'Marcar', text: 'Marque um item quando ele estiver no carrinho. Ele fica riscado e desce para o fim da categoria.' },
         { badge: 'Qtd.', name: 'Quantidade', text: 'A quantidade começa em 1. Escreva o que quiser: “6”, “2 L”, “500 g”…' },

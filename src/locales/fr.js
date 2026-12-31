@@ -90,6 +90,12 @@ export default {
   'np.willAdd': 'Il sera ajouté à vos produits et à votre liste.',
   'np.willAddProduct': 'Il sera ajouté à vos produits.',
   'np.addToList': 'Ajouter à la liste',
+  'np.newCategory': 'Nouvelle catégorie',
+  'np.newCategoryPlaceholder': 'Nom de la nouvelle catégorie',
+  'np.chooseCategory': 'Choisir une catégorie existante',
+  'np.categoryExists': '« {name} » existe déjà : le produit y sera placé.',
+  'np.categoryWillAdd': 'La catégorie « {name} » sera créée.',
+  'np.categoryEmpty': 'Le nom de la catégorie ne peut pas être vide.',
 
   // Settings: products
   'prod.newBtn': 'Nouveau produit',
@@ -189,7 +195,7 @@ export default {
       icon: 'checklist',
       topics: [
         { icons: ['app'], name: 'Ma liste', text: 'L’icône de l’application, en haut à gauche, ramène à votre liste, d’où que vous soyez.' },
-        { icons: ['add'], name: 'Ajouter', text: 'Tapez le nom d’un produit et touchez Ajouter. Dès les premières lettres, vos produits sont suggérés, sans tenir compte des accents ni des majuscules (« era » trouve « Sirop d’érable »). Un nom inconnu ouvre une fenêtre pour corriger le nom et choisir sa catégorie, puis l’ajoute à vos produits.' },
+        { icons: ['add'], name: 'Ajouter', text: 'Tapez le nom d’un produit et touchez Ajouter. Dès les premières lettres, vos produits sont suggérés, sans tenir compte des accents ni des majuscules (« era » trouve « Sirop d’érable »). Un nom inconnu ouvre une fenêtre pour corriger le nom et choisir sa catégorie, puis l’ajoute à vos produits. Le + à côté de la catégorie en crée une nouvelle.' },
         { icons: ['add'], name: 'Produits d’une catégorie', text: 'Le + à droite du nom d’une catégorie ouvre la liste de ses produits. Touchez + pour en mettre un sur la liste ; s’il y est déjà, sa quantité augmente de 1.' },
         { icons: ['checkbox'], name: 'Cocher', text: 'Cochez un article quand il est dans le panier. Il est barré et passe au bas de sa catégorie.' },
         { badge: 'Qté', name: 'Quantité', text: 'La quantité commence à 1. Écrivez ce que vous voulez : « 6 », « 2 L », « 500 g »…' },
