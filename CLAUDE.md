@@ -67,6 +67,8 @@ is no unit test suite; changes are verified in a browser (headless Chrome).
   (`#0b7f86` light, `#40d0d0` dark); keep text on it at WCAG AA contrast.
 - Dialogs are native `<dialog>` opened with `showModal()`, styled by the
   shared `.dialog`, `.dialog__head`, `.dialog__x`, `.dialog__actions` classes.
+  `.dialog` opens just below the toolbar, not centred, so the phone keyboard
+  doesn't cover it.
 - Text fields that react while typing (search, suggestions, duplicate checks,
   counters) use `:value` + `@input`, not `v-model`: Android keyboards keep the
   current word "in composition", and `v-model` only updates once the word is

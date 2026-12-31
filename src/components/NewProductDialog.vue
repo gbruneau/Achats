@@ -70,7 +70,7 @@ function backdrop(event) {
 </script>
 
 <template>
-  <dialog ref="dialog" class="dialog dialog--top" aria-labelledby="new-product-title" @close="emit('cancel')" @click="backdrop">
+  <dialog ref="dialog" class="dialog" aria-labelledby="new-product-title" @close="emit('cancel')" @click="backdrop">
     <div class="dialog__head">
       <h2 id="new-product-title" class="with-icon"><AppIcon name="add" :size="22" /> {{ t('np.title') }}</h2>
       <button type="button" class="dialog__x" :title="t('common.close')" :aria-label="t('common.close')" @click="emit('cancel')">

@@ -135,22 +135,19 @@ button.icon.danger:hover {
 }
 
 /* Modal dialogs (<dialog> opened with showModal). */
+/* Every dialog opens just below the toolbar rather than centred, so the phone
+   keyboard doesn't cover it. */
 .dialog {
   width: min(30rem, calc(100vw - 2rem));
-  margin: auto;
+  margin: 4.25rem auto auto;
+  max-height: calc(100dvh - 5.25rem);
+  overflow-y: auto;
   padding: 1rem 1.1rem 1.1rem;
   border: 1px solid var(--line);
   border-radius: 14px;
   background: var(--surface);
   color: var(--text);
   box-shadow: 0 12px 40px rgba(0, 0, 0, 0.3);
-}
-/* Open just below the toolbar rather than centred, so the phone keyboard
-   doesn't cover it. */
-.dialog--top {
-  margin: 4.25rem auto auto;
-  max-height: calc(100dvh - 5.25rem);
-  overflow-y: auto;
 }
 .dialog::backdrop {
   background: rgba(10, 20, 22, 0.55);
@@ -196,7 +193,10 @@ button.icon.danger:hover {
   margin-top: 0.75rem;
 }
 /* Save, Cancel and Delete in dialogs: an icon only (its name is the title and label). */
-.dialog__btn {
+/* A filled button showing only an icon (its text is in title and aria-label). */
+.dialog__btn,
+.icon-btn {
+  flex: none;
   width: 3rem;
   height: 2.75rem;
   padding: 0;

@@ -57,7 +57,7 @@ function selectAll(event) {
 </script>
 
 <template>
-  <dialog ref="dialog" class="dialog dialog--top share-box" aria-labelledby="share-title" @close="close" @click="backdrop">
+  <dialog ref="dialog" class="dialog share-box" aria-labelledby="share-title" @close="close" @click="backdrop">
     <div class="dialog__head">
       <h2 id="share-title" class="with-icon">
         <AppIcon name="share" :size="20" />

@@ -48,8 +48,8 @@ const editing = ref(null)
   <section class="card">
     <div class="tools">
       <input :value="filter" class="filter" @input="filter = $event.target.value" type="search" :placeholder="t('prod.search')" :aria-label="t('prod.searchAria')" />
-      <button type="button" class="with-icon" @click="adding = true">
-        <AppIcon name="add" :size="20" /> {{ t('prod.newBtn') }}
+      <button type="button" class="icon-btn" :title="t('prod.newBtn')" :aria-label="t('prod.newBtn')" @click="adding = true">
+        <AppIcon name="add" :size="22" />
       </button>
     </div>
 

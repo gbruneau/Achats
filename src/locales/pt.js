@@ -218,11 +218,11 @@ export default {
       title: 'Configurações',
       icon: 'gear',
       topics: [
-        { icons: ['search'], name: 'Produtos', text: 'O botão Novo produto abre uma janela para dar o nome e a categoria. A busca filtra a lista, também sem importar os acentos.' },
+        { icons: ['add', 'search'], name: 'Produtos', text: 'O + no alto (Novo produto) abre uma janela para dar o nome e a categoria. A busca filtra a lista, também sem importar os acentos.' },
         { icons: ['add'], name: 'Adicionar à lista', text: 'O + de um produto o põe na sua lista. Se ele já estiver lá, a quantidade sobe 1 (“2” vira “3”, “2 L” vira “3 L”). Um selo mostra a quantidade na lista.' },
         { icons: ['pencil', 'delete'], name: 'Editar', text: 'O lápis, ou tocar no nome, abre uma janela para renomear o produto, mudar a categoria ou excluí-lo.' },
         { icons: ['check', 'close', 'delete'], name: 'Salvar, cancelar, excluir', text: 'No pé das janelas, ✓ salva (ou adiciona), × fecha sem mudar nada e a lixeira exclui.' },
-        { icons: ['add', 'pencil'], name: 'Categorias', text: 'O + de uma categoria abre uma janela para lhe adicionar um produto. O lápis (ou tocar no nome) permite renomeá-la ou excluí-la; os produtos dela vão então para “Sem categoria”. Nova categoria cria uma.' },
+        { icons: ['add', 'pencil'], name: 'Categorias', text: 'O + de uma categoria abre uma janela para lhe adicionar um produto. O lápis (ou tocar no nome) permite renomeá-la ou excluí-la; os produtos dela vão então para “Sem categoria”. O + no alto (Nova categoria) cria uma.' },
         { icons: ['sortAlpha'], name: 'Ordem alfabética', text: 'As categorias ficam em ordem de A a Z.' },
         { icons: ['grip'], name: 'Ordem personalizada', text: 'Arraste uma categoria pela alça para seguir a ordem dos corredores da sua loja. Essa ordem é guardada se você mudar para alfabética.' },
         { icons: ['checkbox'], name: 'Categorias concluídas no fim', text: 'Em Preferências, esta opção põe no fim da lista uma categoria com todos os itens marcados. Desligada por padrão.' },

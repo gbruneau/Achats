@@ -92,6 +92,10 @@ function keyMove(event, category, delta) {
 
 <template>
   <section class="card">
+    <button type="button" class="new icon-btn" :title="t('cat.new')" :aria-label="t('cat.new')" @click="editing = 'new'">
+      <AppIcon name="add" :size="22" />
+    </button>
+
     <fieldset class="sort">
       <legend>{{ t('cat.order') }}</legend>
       <label>
@@ -151,9 +155,6 @@ function keyMove(event, category, delta) {
       </li>
     </TransitionGroup>
 
-    <button type="button" class="with-icon" @click="editing = 'new'">
-      <AppIcon name="add" :size="20" /> {{ t('cat.new') }}
-    </button>
 
     <CategoryDialog v-if="editing" :category="editing === 'new' ? null : editing" @close="editing = null" />
     <NewProductDialog
@@ -168,6 +169,9 @@ function keyMove(event, category, delta) {
 </template>
 
 <style scoped>
+.new {
+  margin-bottom: 1rem;
+}
 .sort {
   display: flex;
   flex-wrap: wrap;
